@@ -1,0 +1,1 @@
+"""iwanami paradigm map package."""

@@ -1,0 +1,9 @@
+﻿id,title,author,series,edition,publication_year,primary_field,secondary_field,cross_field,field_reason,historical_phase,topic_start_year,topic_end_year,era_reason,paradigm_cluster,confidence_1_5,notes
+1,ソクラテスの弁明・クリトン,プラトン,岩波文庫,,unknown,哲学・人間論,歴史・文明論,歴史・文明論,"matched 哲学・人間論, 歴史・文明論",PHASE 1,,,,,3,
+2,方法序説,デカルト,岩波文庫,,unknown,哲学・人間論,歴史・文明論,歴史・文明論,"matched 哲学・人間論, 歴史・文明論",PHASE 2,,,,,3,
+3,社会契約論,ルソー,岩波文庫,,unknown,哲学・人間論,政治・国家論,"政治・国家論, 歴史・文明論, 社会・文化論","matched 哲学・人間論, 政治・国家論, 歴史・文明論, 社会・文化論",PHASE 2,,,,,3,
+4,国富論,アダム・スミス,岩波文庫,,unknown,経済・資本論,歴史・文明論,歴史・文明論,"matched 経済・資本論, 歴史・文明論",PHASE 1,,,,,3,
+5,種の起源,チャールズ・ダーウィン,岩波文庫,,unknown,科学・自然論,,,matched 科学・自然論,unknown,,,,,3,仮分類
+6,社会的共通資本,宇沢弘文,岩波新書,,1995,経済・資本論,社会・文化論,社会・文化論,"matched 経済・資本論, 社会・文化論",unknown,,,,,3,仮分類
+7,物理学とは何だろうか,朝永振一郎,岩波新書,,1976,科学・自然論,,,matched 科学・自然論,unknown,,,,,3,仮分類
+8,日本の思想,丸山眞男,岩波新書,,1968,哲学・人間論,政治・国家論,"政治・国家論, 歴史・文明論, 日本論・地域論","matched 哲学・人間論, 政治・国家論, 歴史・文明論, 日本論・地域論",PHASE 2,,,,,3,

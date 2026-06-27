@@ -1,0 +1,28 @@
+[project]
+name = "iwanami-paradigm-map"
+version = "0.1.0"
+description = "岩波書店のパラダイム可視化プロジェクト"
+readme = "README.md"
+authors = ["iwanami-paradigm-map team <noreply@example.com>"]
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = [
+    "pandas>=2.0",
+    "pydantic>=2.6",
+    "pyyaml>=6.0",
+    "networkx>=3.0",
+    "plotly>=5.0",
+    "pyvis>=3.0",
+    "markdown>=3.0"
+]
+
+[project.scripts]
+iwanami-paradigm-map = "src.cli:main"
+
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
